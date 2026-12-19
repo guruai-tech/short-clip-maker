@@ -1,0 +1,23 @@
+{
+  "channel_name": "น้องต้นกล้า",
+  "tagline": "เรียนรู้ทีละนิด โตขึ้นทุกวัน",
+  "icon": "Sprout",
+  "voice": "Puck",
+  "voice_style": "energetic, cheerful Thai male creator hosting a short vertical video, smiling voice, fast but clear pace, punchy and confident, very short pauses between lines",
+  "mascot": {
+    "type": "svg",
+    "description": "cute green sprout mascot: round mint-green seed-shaped body, two bright green leaves on a short stem on its head, round dark eyes, pink cheeks, small stubby arms"
+  },
+  "endcard": {
+    "enabled": false,
+    "icon": "Store",
+    "head": "ร้าน[[ของคุณ]]",
+    "sub": "บอกสั้นๆ ว่าเรามีอะไร",
+    "chips": [["Star", "จุดเด่น 1"], ["Gift", "จุดเด่น 2"], ["Rocket", "จุดเด่น 3"]],
+    "url": "example.com",
+    "lines": [
+      ["สนใจ[[สินค้าของเรา]]", "ถ้าสนใจสินค้าของเรา"],
+      ["ดูได้ที่ [[example.com]]", "ดูได้ที่ เอ็กซ์แซมเปิล ดอท คอม ครับ"]
+    ]
+  }
+}

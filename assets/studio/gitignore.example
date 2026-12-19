@@ -1,0 +1,6 @@
+.env
+.venv/
+build/
+output/
+remotion/node_modules/
+remotion/out/
